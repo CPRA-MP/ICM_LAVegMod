@@ -7,8 +7,8 @@ ptype = 'mortality'
 #UT = np.genfromtxt('C:/Eric/git/ICM_LAVegMod/tables/establishment_EMERGENT.csv',skip_header=1,usecols=range(1,24),dtype='float',delimiter=',')
 #ptype = 'establishment'
 
-cat = 'C:/Eric/git/ICM_LAVegMod/CRMS_niche_statistics/LAVegMod_coverage_attributes_G710.csv'
-outd = 'C:/Eric/git/ICM_LAVegMod/tables/units_ppt_m/G710'
+cat = 'C:/Eric/git/ICM_LAVegMod/CRMS_niche_statistics/LAVegMod_coverage_attributes_G712.csv'
+outd = 'C:/Eric/git/ICM_LAVegMod/tables/units_ppt_m/G712'
 plotlog = True
 
 if plotlog:
